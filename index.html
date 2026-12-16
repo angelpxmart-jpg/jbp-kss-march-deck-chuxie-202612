@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%2313227f%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-size%3D%2738%27%20text-anchor%3D%27middle%27%20fill%3D%27white%27%20font-family%3D%27sans-serif%27%3E%E9%87%91%3C/text%3E%3C/svg%3E"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金盛世 3 月大檔企劃（初協簡報）</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>:root{--blue:#13227f;--blue2:#2235a5;--blue3:#7986cb;--blue4:#c5cae9;--bl:#eef0fa;--red:#e40011;--rs:#fff0f0;--ink:#1a1a1a;--ink2:#444;--slate:#757575;--line:#e0e0e0;--surface:#f7f8fc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Roboto,"Noto Sans TC","PingFang TC",sans-serif;color:var(--ink);background:#e9ebf2;padding:24px 0}
+.slide{width:1280px;height:720px;margin:0 auto 24px;background:#fff;position:relative;overflow:hidden;padding:44px 64px 56px;display:flex;flex-direction:column;box-shadow:0 2px 12px rgba(19,34,127,.12)}
+.slide h2{font-size:34px;line-height:1.25;font-weight:900;color:var(--blue);margin-bottom:22px;padding-left:16px;border-left:8px solid var(--red)}
+.pg{position:absolute;right:28px;bottom:16px;font-size:13px;color:var(--slate)}
+.foot{position:absolute;left:64px;bottom:16px;font-size:12px;color:var(--slate)}
+.r{color:var(--red)}
+.row{display:flex;gap:20px;flex:1;min-height:0}
+.row2{display:flex;gap:20px;margin-top:22px;flex:1}
+.col{display:flex;flex-direction:column;gap:16px;min-height:0}
+.w62{flex:1.55}.w38{flex:1}.w50{flex:1}.w42{flex:1}.w58{flex:1.35}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;box-shadow:rgba(19,34,127,.06) 0 2px 8px}
+.ct{font-size:16px;font-weight:700;color:#5b6275;margin-bottom:12px}
+.ct.w{color:#c5cae9}
+.note{font-size:14px;color:var(--ink2);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);line-height:1.5}
+.kpi{background:var(--blue);color:#fff;border-radius:14px;padding:18px 24px}
+.k1{font-size:60px;font-weight:900;line-height:1.05;letter-spacing:-1px}.k1 small{font-size:26px;margin-left:4px}
+.k2{font-size:16px;line-height:1.55;color:#dfe2f5;margin-top:6px}.k2 b.r{color:#ffd84a}
+/* column chart */
+.chart{position:relative;margin-top:6px}
+.bars{display:flex;gap:10px;align-items:flex-end;height:100%;padding-bottom:0;border-bottom:2px solid #c5cad8;position:absolute;left:0;right:0;bottom:0;top:0}
+.b{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;height:100%;padding-bottom:28px}
+.b i{display:block;width:100%;background:var(--blue3);border-radius:5px 5px 0 0}
+.b.hot i{background:var(--red)}
+.b em{font-style:normal;font-size:14px;font-weight:700;color:var(--ink2);margin-bottom:4px}
+.b.hot em{color:var(--red);font-weight:900;font-size:16px}
+.b u{position:absolute;bottom:4px;text-decoration:none;font-size:13px;color:#5b6275;white-space:nowrap}
+.avg{position:absolute;left:0;right:0;border-top:2px dashed var(--blue);z-index:2;height:0}
+.avg span{position:absolute;right:0;top:-24px;font-size:13px;font-weight:700;color:var(--blue);background:#fff;padding:0 4px}
+.leg{display:flex;gap:6px;align-items:center;font-size:13px;color:#5b6275;margin-top:8px;flex-wrap:wrap}
+.leg i{width:12px;height:12px;border-radius:3px;display:inline-block;margin-left:12px}.leg i:first-child{margin-left:0}
+.leg i.hot{background:var(--red)}.leg i.norm{background:var(--blue3)}.leg i.dash{background:none;border-top:2px dashed var(--blue);border-radius:0;height:0;width:18px}
+/* h bars */
+.hb{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:15px}
+.hb .n{width:84px;color:var(--ink2)}.hb .t{flex:1;background:var(--surface);border-radius:5px;height:26px}
+.hb .t i{display:block;height:100%;border-radius:5px}
+.hb i.b1{background:var(--blue4)}.hb i.b2{background:var(--blue3)}.hb i.b3{background:var(--blue)}.hb i.g{background:#bdbdbd}
+.hb b{width:44px;text-align:right;font-weight:900;color:var(--blue)}
+/* table */
+.tb{width:100%;border-collapse:collapse;font-size:16px}
+.tb th{font-size:13px;color:#5b6275;text-align:right;padding:5px 8px;border-bottom:2px solid #c5cad8;font-weight:700}
+.tb td{padding:6px 8px;border-bottom:1px solid #eceef3}
+.tb td+td,.tb th+th{text-align:right}
+.tb td:first-child{color:var(--ink2);text-align:left}
+.tb td.r,.tb b.r{font-weight:900}
+/* P4 */
+.tl4{display:flex;gap:16px}
+.mo{flex:1;border-radius:14px;padding:16px 20px;border:1px solid var(--line);background:var(--surface)}
+.mo.good{background:var(--rs);border:2px solid var(--red);flex:1.4}
+.mh{font-size:30px;font-weight:900;color:#9aa0b5}.mo.good .mh{color:var(--red)}
+.mt{font-size:17px;font-weight:700;margin:4px 0 8px;line-height:1.45}.mn{font-size:15px;color:var(--ink2);line-height:1.5}.mn.r{font-weight:700}
+.goal{flex:1;display:flex;flex-direction:column;gap:10px}
+.gh{font-size:20px;font-weight:900;color:var(--blue);display:flex;gap:12px;align-items:center}
+.gh b{width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;flex:none}
+.goal p{font-size:17px;line-height:1.65;color:var(--ink2)}.goal p b.r{font-weight:900;font-size:20px}
+/* P5 */
+.hero314{flex:1;background:linear-gradient(160deg,#2235a5,#13227f);color:#fff;text-align:center;display:flex;flex-direction:column;justify-content:center;border:none}
+.big{font-size:130px;font-weight:900;line-height:1;color:#ffd84a;letter-spacing:-3px}
+.hs{font-size:22px;font-weight:700;margin-top:10px;line-height:1.5}.hs2{font-size:16px;color:#c5cae9;margin-top:14px;line-height:1.6}
+.tri{display:flex;gap:14px}.tri>div{flex:1;font-size:14px;line-height:1.55;color:var(--ink2);background:var(--bl);border-radius:10px;padding:10px 12px}.tri b{display:block;color:var(--blue);font-size:16px;margin-bottom:2px}
+.plist{margin-top:16px;padding:14px 22px}.plist .ct{margin-bottom:8px}
+.pds{display:flex;flex-wrap:wrap;gap:8px}
+.pd{font-size:15px;background:var(--bl);color:var(--blue);border-radius:20px;padding:5px 14px 5px 6px;display:inline-flex;gap:8px;align-items:center;font-weight:500}
+.pd b{width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+/* P6 */
+.cols3{display:flex;gap:26px;align-items:flex-end;height:310px;border-bottom:2px solid #c5cad8;padding:0 20px;position:relative}
+.cc{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;height:100%}
+.cc .cv{width:100%;background:var(--blue3);border-radius:6px 6px 0 0}.cc .cv.hot{background:var(--blue)}
+.cc b{font-size:24px;font-weight:900;color:var(--blue);margin-bottom:5px;order:-1}
+.cc u{position:absolute;bottom:-52px;text-decoration:none;font-size:14px;color:#5b6275;text-align:center;line-height:1.4;white-space:nowrap}
+.gr{display:flex;justify-content:space-around;margin:62px 0 0;padding:0 70px}
+.gr span{font-size:17px;font-weight:900;color:var(--red);background:var(--rs);border-radius:14px;padding:2px 14px}
+.col>.ct{margin-bottom:0}
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1}
+.kp{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;justify-content:center}
+.kp .v{font-size:40px;font-weight:900;color:var(--blue);line-height:1.1}.kp .l{font-size:14px;color:var(--ink2);margin-top:6px;line-height:1.5}
+/* P7 */
+.goalbars{display:flex;gap:10px;align-items:flex-end;height:390px;padding:0 10px;border-bottom:2px solid #c5cad8;margin-top:6px}
+.gb{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;height:100%}
+.gb i{display:block;width:100%;max-width:130px;background:var(--blue3);border-radius:8px 8px 0 0}.gb.t i{background:var(--red)}
+.gb b{font-size:24px;font-weight:900;color:var(--blue);margin-bottom:6px}.gb b.r{color:var(--red);font-size:28px}
+.gb u{position:absolute;bottom:-30px;text-decoration:none;font-size:14px;color:#5b6275;white-space:nowrap}
+.arr{align-self:center;font-size:30px;font-weight:900;color:var(--red);margin-bottom:100px}
+.w42 .note{margin-top:44px}
+.col>.card{flex:1}.col>.kpi{flex:none}
+.tb.l td+td{text-align:left}.tb td:first-child{white-space:nowrap}
+.bigt{font-size:26px;font-weight:900}
+.ask{background:var(--blue);border:none;color:#fff}
+.asks{display:flex;gap:14px}.asks>div{flex:1;background:rgba(255,255,255,.12);border-radius:10px;padding:12px 14px;font-size:17px;font-weight:700;display:flex;gap:10px;align-items:center}
+.asks b{width:28px;height:28px;border-radius:50%;background:#ffd84a;color:var(--blue);display:flex;align-items:center;justify-content:center;flex:none}
+.nx{font-size:14px;color:#dfe2f5;margin-top:12px;line-height:1.55}
+/* P8 */
+.tline{position:relative;display:flex;margin-top:60px}
+.axis{position:absolute;left:4%;right:4%;top:11px;height:4px;background:var(--blue4);border-radius:2px}
+.st{flex:1;text-align:center;position:relative}
+.dot{width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--blue2);margin:0 auto 14px;position:relative}
+.st.hot .dot{background:var(--red);border-color:var(--red);transform:scale(1.35)}
+.st .d{font-size:22px;font-weight:900;color:var(--blue)}.st.hot .d{color:var(--red);font-size:26px}
+.st .n{font-size:18px;font-weight:700;margin-top:6px}.st .s{font-size:15px;color:var(--ink2);margin-top:4px;line-height:1.5;padding:0 6px}
+.phases{display:flex;gap:6px;margin-top:70px}
+.ph{padding:14px 10px;text-align:center;font-weight:700;font-size:17px;border-radius:10px}
+.p1{flex:2;background:var(--bl);color:var(--blue)}.p2{flex:2;background:var(--blue4);color:var(--blue)}.p3{flex:1.4;background:var(--red);color:#fff}.p4{flex:1;background:var(--surface);color:var(--blue)}
+/* cover */
+.cover{background:linear-gradient(160deg,#2235a5,#13227f);color:#fff;flex-direction:row;align-items:center;gap:40px;padding:64px}
+.heartbg{position:absolute;right:-50px;top:-90px;font-size:520px;color:rgba(255,255,255,.05);line-height:1}
+.cv-l{flex:1.3;position:relative}.cv-r{flex:1;position:relative;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:26px 30px}
+.tag{display:inline-block;background:#ffd84a;color:var(--blue);font-weight:900;font-size:19px;border-radius:30px;padding:7px 20px;margin-bottom:26px}
+.cover h1{font-size:60px;line-height:1.2;font-weight:900;letter-spacing:1px}.sub{font-size:24px;margin-top:22px;opacity:.9}
+.ag-t{font-size:14px;letter-spacing:3px;font-weight:700;color:#ffd84a;margin-bottom:12px}
+.ag{display:flex;gap:14px;align-items:center;padding:13px 0;border-top:1px solid rgba(255,255,255,.25);font-size:19px;font-weight:500}
+.ag b{font-size:24px;font-weight:900;color:#ffd84a;width:34px}.ag span{flex:1;line-height:1.4}.ag em{font-style:normal;font-size:14px;opacity:.7}
+@media print{body{background:#fff;padding:0}.slide{margin:0;box-shadow:none;page-break-after:always}@page{size:1280px 720px;margin:0}}
+
+.ask{display:flex;flex-direction:column;justify-content:center}.asks>div{font-size:19px;padding:16px 16px}.nx{font-size:15px;margin-top:16px}
+.tl4{flex:1}.row2{flex:1.1}
+.mh{font-size:40px}.mt{font-size:21px}.mn{font-size:18px}.mo{display:flex;flex-direction:column;justify-content:center}
+.goal{justify-content:center}.goal p{font-size:20px}.gh{font-size:23px}.goal p b.r{font-size:26px}
+.tline{margin-top:90px}.dot{width:34px;height:34px;border-width:6px;margin-bottom:18px}.axis{top:15px;height:5px}
+.st .d{font-size:28px}.st.hot .d{font-size:32px}.st .n{font-size:22px;margin-top:8px}.st .s{font-size:17px}
+.phases{margin-top:120px}.ph{padding:24px 10px;font-size:20px}
+
+.cover h1{font-size:52px;line-height:1.3}.cover h1 span{display:block;white-space:nowrap}
+.b.st{padding-bottom:28px}.b.st i{border-radius:0;width:100%}.b.st i.x{background:var(--blue3);border-radius:0 0 0 0}.b.st i.o{background:var(--blue4);border-radius:5px 5px 0 0}
+.b.st.hot i.x{background:var(--red)}.b.st.hot i.o{background:#ffb3ba}
+.b.st{flex-direction:column-reverse;justify-content:flex-start}
+.b.st em{order:3;margin:0 0 4px}.b.st i.x{order:1}.b.st i.o{order:2}
+.leg i.oth{background:var(--blue4)}
+.tb tr.hl td{background:var(--rs);font-weight:700}.tb tr.hl td.r{font-size:19px}.tb tr.tt td{border-top:2px solid #c5cad8;font-weight:700}
+.tb th{padding:4px 8px}
+.col>.card{flex:none}.col>.card:last-child{flex:1}
+.flow{display:flex;gap:0;margin-bottom:24px}
+.fs{flex:1;padding:18px 30px 18px 52px;position:relative;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 50%,calc(100% - 34px) 100%,0 100%,34px 50%);margin-left:-12px}
+.fs:first-child{margin-left:0;padding-left:30px;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 50%,calc(100% - 34px) 100%,0 100%)}
+.fs.gray{background:#eceef6}.fs.hot{background:var(--red);color:#fff;flex:1.35}
+.fh{font-size:34px;font-weight:900;color:#9aa0b5}.fs.hot .fh{color:#fff}
+.ft{font-size:18px;font-weight:700;line-height:1.45;margin:2px 0 6px}.fn{font-size:15px;color:var(--ink2)}.fs.hot .fn{color:#ffe0e3;font-weight:700}
+.pts{display:flex;flex-direction:column;gap:14px;flex:1}
+.pt{display:flex;gap:18px;align-items:center;border:1px solid var(--line);border-left:8px solid var(--blue);border-radius:12px;padding:16px 26px;flex:1;background:#fff;box-shadow:rgba(19,34,127,.06) 0 2px 8px}
+.pt>b{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;font-size:24px;display:flex;align-items:center;justify-content:center;flex:none}
+.pt h3{font-size:22px;color:var(--blue);font-weight:900;margin-bottom:4px}.pt p{font-size:20px;line-height:1.6;color:var(--ink2)}
+.hi{color:var(--red);font-weight:900;font-size:24px}
+.row.two{gap:24px}.pn{flex:1;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:rgba(19,34,127,.06) 0 2px 8px}
+.pnh{padding:14px 22px;font-size:21px;font-weight:900;color:#fff;display:flex;gap:12px;align-items:center}.pnh.a{background:var(--blue)}.pnh.b{background:var(--red)}
+.pnh span{background:#fff;color:var(--blue);font-size:14px;border-radius:14px;padding:2px 12px}.pnh.b span{color:var(--red)}
+.pnb{flex:1;padding:18px 22px;display:flex;flex-direction:column}.pnb .g4{flex:1}
+.pnf{background:var(--bl);padding:14px 22px;font-size:17px;color:var(--ink2)}.pnf b{color:var(--blue);margin-right:10px;font-weight:900}.pnf.b{background:var(--rs)}.pnf.b b{color:var(--red)}
+.cols3{height:290px}.gr{margin-top:60px}
+.arr{position:relative;width:170px;flex:none;align-self:flex-end;height:100%}
+.arr svg{position:absolute;left:0;bottom:0}
+.al{position:absolute;left:0;right:0;top:40px;text-align:center}.al b{display:block;font-size:44px;font-weight:900;color:var(--red);line-height:1}.al span{font-size:15px;color:var(--ink2)}
+.goalbars{height:400px;gap:0}.w42{flex:1.05}
+
+.pnh.b{background:none}.pnh.d{background:var(--red)}.pnh.d span{color:var(--red)}.pnf.b{background:none}.pnf.d{background:var(--rs)}.pnf.d b{color:var(--red)}
+.pnf{height:58px;display:flex;align-items:center}.pnh{height:58px}
+.arr{height:400px}.arr svg{top:0;bottom:auto}.al{top:12px}
+.hb{margin:16px 0}
+.arr{margin-bottom:0}.al{top:40px}
+.al{top:60px}.al2{position:absolute;left:30px;right:0;top:230px;text-align:center;font-size:16px;font-weight:700;color:var(--ink2)}
+.al{top:20px;right:30px}
+
+.hb i.rd{background:var(--red)}.hb .n{width:96px}.hb b{width:56px}
+.n77{display:flex;align-items:center;gap:26px;background:var(--bl);border-radius:12px;padding:12px 26px;margin-bottom:14px}
+.nt{flex:1.3;font-size:16px;color:var(--ink2)}.nt b{display:block;font-size:20px;color:var(--blue);font-weight:900}
+.nv span{display:block;font-size:14px;color:#5b6275}.nv b{font-size:28px;font-weight:900;color:var(--blue);line-height:1.2}.nv b.r{color:var(--red)}
+.ar{font-size:30px;color:var(--blue3)}.nd{font-size:34px;font-weight:900;color:var(--red);background:#fff;border-radius:10px;padding:2px 16px}
+.pt{padding:10px 26px}.pt p{font-size:19px}.pt h3{font-size:21px}.fs{padding-top:14px;padding-bottom:14px}.flow{margin-bottom:16px}
+.hb{margin:10px 0}
+
+.cols3.c4{gap:18px}.cc .cv.gy{background:#bdbdbd}
+.gr.g4p{justify-content:flex-start;padding:0;margin-top:62px;gap:0}.gr.g4p span{flex:1;text-align:center;background:none;color:var(--red)}
+.gr.g4p span:first-child{margin-left:-0;position:relative;left:12%}
+.gr.g4p span.dn{color:var(--red)}
+.gr.g4p{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:0 20px}.gr.g4p span{left:0!important;flex:none;background:var(--rs);border-radius:14px;justify-self:center;padding:2px 14px}.gr.g4p span.e{background:none}
+.pnf b{white-space:nowrap;flex:none}.gr.g4p{margin-top:56px}
+</style></head><body>
+<section class="slide cover">
+ <div class="heartbg">♥</div>
+ <div class="cv-l">
+  <div class="tag">2027 年 3 月 白色情人節大檔</div>
+  <h1><span>金盛世 3 月衛生紙大檔</span><span>「紙愛你」企劃</span></h1>
+  <p class="sub">清清白白愛你，$314 紙給你</p>
+ </div>
+ <div class="cv-r">
+  <div class="ag-t">AGENDA</div>
+  <div class="ag"><b>01</b><span>衛生紙需要大檔：現況與過去兩檔驗證</span><em>P2–P3</em></div>
+  <div class="ag"><b>02</b><span>為什麼是 2027 年 3 月</span><em>P4</em></div>
+  <div class="ag"><b>03</b><span>「紙愛你」活動怎麼做</span><em>P5</em></div>
+  <div class="ag"><b>04</b><span>目標、預算與時程</span><em>P6–P7</em></div>
+ </div>
+</section>
+<section class="slide">
+ <h2>衛生紙業績靠大檔撐，主力箱購 1–11 月比去年下滑 5.6%</h2>
+ <div class="row">
+  <div class="card w62">
+   <div class="ct">2026 年衛生紙月成交（萬元），箱購占 86%</div>
+   <div class="chart" style="height:454px"><div class="avg" style="bottom:214px"><span>675</span></div><div class="bars"><div class="b st "><em>678</em><i class="o" style="height:27px"></i><i class="x" style="height:158px"></i><u>1月</u></div><div class="b st "><em>520</em><i class="o" style="height:19px"></i><i class="x" style="height:123px"></i><u>2月</u></div><div class="b st hot"><em>1,397</em><i class="o" style="height:48px"></i><i class="x" style="height:333px"></i><u>3月</u></div><div class="b st "><em>812</em><i class="o" style="height:30px"></i><i class="x" style="height:191px"></i><u>4月</u></div><div class="b st "><em>656</em><i class="o" style="height:33px"></i><i class="x" style="height:145px"></i><u>5月</u></div><div class="b st "><em>769</em><i class="o" style="height:28px"></i><i class="x" style="height:181px"></i><u>6月</u></div><div class="b st "><em>706</em><i class="o" style="height:25px"></i><i class="x" style="height:167px"></i><u>7月</u></div><div class="b st "><em>654</em><i class="o" style="height:29px"></i><i class="x" style="height:149px"></i><u>8月</u></div><div class="b st "><em>688</em><i class="o" style="height:27px"></i><i class="x" style="height:160px"></i><u>9月</u></div><div class="b st "><em>591</em><i class="o" style="height:31px"></i><i class="x" style="height:130px"></i><u>10月</u></div><div class="b st hot"><em>1,228</em><i class="o" style="height:40px"></i><i class="x" style="height:295px"></i><u>11月</u></div></div></div>
+   <div class="leg"><i class="hot"></i>大檔月（3 月、雙 11）<i class="norm"></i>箱購<i class="oth"></i>其他渠道<i class="dash"></i>無大檔月份平均 675 萬</div>
+  </div>
+  <div class="col w38">
+   <div class="card">
+    <div class="ct">1–11 月衛生紙成交：分渠道（萬元）</div>
+    <table class="tb">
+     <tr><th></th><th>2025</th><th>2026</th><th>變化</th></tr>
+     <tr class="hl"><td>箱購（全聯倉庫）</td><td>7,888</td><td>7,450</td><td class="r">-5.6%</td></tr>
+     <tr><td>RT（大全聯）</td><td>1,010</td><td>932</td><td>-7.7%</td></tr>
+     <tr><td>轉單（廠商直送）</td><td>20</td><td>319</td><td>+299 萬</td></tr>
+     <tr class="tt"><td>合計</td><td>8,918</td><td>8,700</td><td>-2.4%</td></tr>
+    </table>
+    <div class="note">箱購少 <b class="r">438 萬</b>，是整體下滑的主因；訂單數少 15%（54,595 筆）</div>
+   </div>
+   <div class="card">
+    <div class="ct">大檔拉的是訂單數：2026 年箱購月訂單（筆）</div>
+    <div class="hb"><span class="n">3 月</span><div class="t"><i class="rd" style="width:95%"></i></div><b>8,610</b></div><div class="hb"><span class="n">雙 11</span><div class="t"><i class="rd" style="width:81%"></i></div><b>7,326</b></div><div class="hb"><span class="n">平常月平均</span><div class="t"><i class="b2" style="width:47%"></i></div><b>4,295</b></div>
+    <div class="note">大檔月訂單明顯高於平常月，是補回箱購訂單的方式</div>
+   </div>
+  </div>
+ </div>
+ <div class="foot">資料：BI 每小時業績明細，品名含「衛生紙」，2026 年 1–11 月</div>
+<div class="pg">2 / 7</div></section>
+<section class="slide">
+ <h2>過去兩檔已驗證：77 證明大檔可連年成長，520 證明互動與發稿有效</h2>
+ <div class="row two">
+  <div class="pn">
+   <div class="pnh a"><span>衛生紙</span>77 衛生紙節</div>
+   <div class="pnb">
+    <div class="ct">77 衛生紙節（7 月大檔）：7 月全月衛生紙成交（萬元）</div>
+    <div class="cols3 c4">
+     <div class="cc"><div class="cv" style="height:116px"></div><b>482</b><u>2023</u></div>
+     <div class="cc"><div class="cv" style="height:183px"></div><b>757</b><u>2024</u></div>
+     <div class="cc"><div class="cv hot" style="height:250px"></div><b>1,033</b><u>2025</u></div>
+     <div class="cc"><div class="cv gy" style="height:170px"></div><b>706</b><u>2026 未辦 77</u></div>
+    </div>
+    <div class="gr g4p"><span class="e"></span><span class="e"></span><span>+37%</span><span class="dn">-31.7%</span></div>
+   </div>
+   <div class="pnf"><b>借鏡</b>有辦 77 的年份連年成長，2026 年未辦就下滑</div>
+  </div>
+  <div class="pn">
+   <div class="pnh d"><span>飲料</span>520 飲料節</div>
+   <div class="pnb">
+    <div class="ct">2025 年 5 月，全電商自辦</div>
+    <div class="g4">
+     <div class="kp"><div class="v">+115%</div><div class="l">箱購飲料業績 3,486 萬<br>5/12–6/5</div></div>
+     <div class="kp"><div class="v">22 篇</div><div class="l">新聞稿<br>廣告價值約 219 萬</div></div>
+     <div class="kp"><div class="v">5.35%</div><div class="l">互動廣告 CTR<br>高於春節檔互動版位 4.63%</div></div>
+     <div class="kp"><div class="v">+109%</div><div class="l">每日首購人數<br>894 → 1,843（5/16–5/25）</div></div>
+    </div>
+   </div>
+   <div class="pnf d"><b>借鏡</b>互動廣告、發稿、首購的操作機制</div>
+  </div>
+ </div>
+<div class="pg">3 / 7</div></section>
+<section class="slide">
+ <h2>2027 年第一檔大檔放 3 月：推箱購、讓 JBP 好收尾</h2>
+ <div class="flow">
+  <div class="fs gray"><div class="fh">1 月</div><div class="ft">來不及準備</div><div class="fn">2026 年 678 萬</div></div>
+  <div class="fs gray"><div class="fh">2 月</div><div class="ft">春節期間不出貨<br>廣告會浪費</div><div class="fn">2026 年 520 萬，全年最低</div></div>
+  <div class="fs hot"><div class="fh">3 月</div><div class="ft">3/5–3/18 三月小學堂<br>3/14 白色情人節開搶</div><div class="fn">2026 年 1,397 萬，單月最高</div></div>
+ </div>
+ <div class="n77">
+  <div class="nt"><b>77 衛生紙節</b>7 月的衛生紙大檔，2026 年未辦</div>
+  <div class="nv"><span>2025 年 7 月（有 77）</span><b>1,033 萬</b></div>
+  <div class="ar">→</div>
+  <div class="nv"><span>2026 年 7 月（未辦 77）</span><b class="r">706 萬</b></div>
+  <div class="nd">-31.7%</div>
+ </div>
+ <div class="pts">
+  <div class="pt"><b>1</b><div><h3>推箱購，拉高全站業績</h3><p>箱購占衛生紙成交 <span class="hi">86%</span>，今年卻下滑 <span class="hi">5.6%</span>。大檔直接拉高箱購業績，帶動全站整體成長。</p></div></div>
+  <div class="pt"><b>2</b><div><h3>加速 JBP 達成目標，好收尾</h3><p>JBP 合約期滿（緩衝期至 5/31）時，業績達成率目標 <span class="hi">8 成</span>。<span class="hi">3/14 開搶在期滿前</span>，這檔直接計入達成率。</p></div></div>
+  <div class="pt"><b>3</b><div><h3>為 2027 年做第一個話題</h3><p>「紙愛你」做成<span class="hi">全年第一檔</span>衛生紙話題，讓品類在 3 月重新被看見。</p></div></div>
+ </div>
+<div class="pg">4 / 7</div></section>
+<section class="slide">
+ <h2>「紙愛你」活動設計：$314 天天搶，搭小學堂與互動廣告</h2>
+ <div class="row">
+  <div class="card hero314">
+   <div class="ct w">引流價搶購</div>
+   <div class="big">$314</div>
+   <div class="hs">3/14–3/18 天天搶<br>每天兩品，共 10 品</div>
+   <div class="hs2">口號「清清白白愛你」<br>搶購副標「紙給你」</div>
+  </div>
+  <div class="col" style="flex:1.5">
+   <div class="card">
+    <div class="ct">母檔：三月小學堂 3/5–3/18</div>
+    <table class="tb">
+     <tr><td>箱購每滿 699</td><td><b class="r">贈 1,000 點</b></td></tr>
+     <tr><td>三四層抽取式</td><td><b class="r">再多贈 500 點</b></td></tr>
+     <tr><td>RT 衛生紙與濕巾滿 799</td><td><b class="r">折 110</b></td></tr>
+     <tr><td>下單登記</td><td><b class="r">贈熊好用一箱</b></td></tr>
+    </table>
+   </div>
+   <div class="card">
+    <div class="ct">曝光與受眾</div>
+    <div class="tri">
+     <div><b>互動廣告</b>站內版位 A／B 兩版<br>擦開揭曉、告白信封</div>
+     <div><b>發稿</b>曝光目標 20 篇<br>發稿日接近 3/14</div>
+     <div><b>受眾</b>不限首購<br>擴大購買衛生紙族群</div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="card plist"><div class="ct">10 品陣容（主力款接力：CONSOFY 3 層、倍潔雅柔軟舒適、好韌真）</div><div class="pds"><span class="pd"><b>1</b>CONSOFY 3 層</span><span class="pd"><b>2</b>春風抽取式</span><span class="pd"><b>3</b>舒潔棉柔舒適 5 串</span><span class="pd"><b>4</b>得意抽取式</span><span class="pd"><b>5</b>舒潔棉柔舒適 30 包</span><span class="pd"><b>6</b>舒潔雲柔舒適</span><span class="pd"><b>7</b>五月花新柔韌</span><span class="pd"><b>8</b>五月花聰明萬用紙巾</span><span class="pd"><b>9</b>柔情特柔手繪條紋</span><span class="pd"><b>10</b>倍潔雅 × 熊好用</span></div></div>
+<div class="pg">5 / 7</div></section>
+<section class="slide">
+ <h2>目標與預算：衛生紙成交 +70%，預算 50–100 萬</h2>
+ <div class="row">
+  <div class="card w42">
+   <div class="ct">3 月全站衛生紙成交（萬元）</div>
+   <div class="goalbars">
+    <div class="gb"><b>1,397</b><i style="height:200px"></i><u>2026 年 3 月</u></div>
+    <div class="arr">
+     <svg viewBox="0 0 170 400" width="170" height="400"><defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="16" refY="11" orient="auto"><path d="M0,0 L22,11 L0,22 z" fill="#e40011"/></marker></defs><line x1="6" y1="185" x2="158" y2="76" stroke="#e40011" stroke-width="5" marker-end="url(#ah)"/></svg>
+     <div class="al"><b>+70%</b></div><div class="al2">增量約 978 萬</div>
+    </div>
+    <div class="gb t"><b class="r">約 2,376</b><i style="height:340px"></i><u>2027 年 3 月目標</u></div>
+   </div>
+  </div>
+  <div class="col w58">
+   <div class="card">
+    <div class="ct">預算規模：<span class="r bigt">50–100 萬</span>（含發稿與廣告）</div>
+    <table class="tb l">
+     <tr><td>發稿</td><td>曝光目標 20 篇，發稿日接近 3/14</td></tr>
+     <tr><td>廣告</td><td>外投廣告</td></tr>
+     <tr><td>預算來源</td><td>全站資源＋金盛世 JBP 費用，金額依發稿與廣告費用、預估業績估算</td></tr>
+    </table>
+    <div class="note">全站取得整體業績提升；JBP 以既有費用換取達成率與好收尾</div>
+   </div>
+   <div class="card ask">
+    <div class="ct w">待確認</div>
+    <div class="asks"><div><b>1</b>執行 3 月大檔「紙愛你」</div><div><b>2</b>預算規模 50–100 萬與來源</div></div>
+    <div class="nx">確認後：請代理商提案渠道與預算配置、投放時程、預估成效，再確認實際廣告預算</div>
+   </div>
+  </div>
+ </div>
+<div class="pg">6 / 7</div></section>
+<section class="slide">
+ <h2>時程：1 月確認，3/14 開搶，3/19 起檢討</h2>
+ <div class="tline"><div class="axis"></div><div class="st "><div class="dot"></div><div class="d">1 月</div><div class="n">對外確認</div><div class="s">金盛世、小學堂</div></div><div class="st "><div class="dot"></div><div class="d">2 月</div><div class="n">備貨與素材</div><div class="s">春節期間不出貨</div></div><div class="st "><div class="dot"></div><div class="d">3/4</div><div class="n">預熱開始</div><div class="s">互動版位預熱</div></div><div class="st "><div class="dot"></div><div class="d">3/7</div><div class="n">倒數</div><div class="s">公布搶購品</div></div><div class="st hot"><div class="dot"></div><div class="d">3/14</div><div class="n">開搶</div><div class="s">$314 天天搶開始</div></div><div class="st "><div class="dot"></div><div class="d">3/15–3/18</div><div class="n">每天搶購</div><div class="s">主力款接力</div></div><div class="st "><div class="dot"></div><div class="d">3/19 起</div><div class="n">結算檢討</div><div class="s">成效回報</div></div></div>
+ <div class="phases"><div class="ph p1">籌備期　1–2 月</div><div class="ph p2">預熱期　3/4–3/13</div><div class="ph p3">搶購期　3/14–3/18</div><div class="ph p4">檢討</div></div>
+<div class="pg">7 / 7</div></section></body></html>
